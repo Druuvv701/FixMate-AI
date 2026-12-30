@@ -1,0 +1,67 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+data/
+reports/
+build/
+dist/
+*.exe
+.pytest_cache/
+models/*.joblib
+models/*.tmp
+models/model_metadata.json
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Private system telemetry
+data/
+reports/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.csv
+*.log
+
+# Generated ML models
+models/
+*.joblib
+*.pkl
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Backup files
+*.bak
+*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
