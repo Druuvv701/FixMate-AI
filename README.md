@@ -5,7 +5,45 @@
 FixMate AI is a full-stack Windows diagnostics prototype that helps users understand why their computer may be slowing down, running low on storage, or exhibiting unusual resource usage. It combines live system monitoring, deterministic diagnostic rules, an unsupervised machine learning model, and a locally hosted language model in a React dashboard.
 
 The application provides explanations and recommendations; it does not automatically delete files or terminate processes.
+## Application Showcase
 
+Screenshots captured from the running local application
+using actual system telemetry.
+
+### System Overview
+
+![System Overview](screenshots/dashboard.png)
+
+Real-time CPU, RAM, storage and battery monitoring,
+with a rule-based system condition score.
+
+### Machine Learning Anomaly Detection
+
+![ML Anomaly Detection](screenshots/anomaly.png)
+
+Isolation Forest analysis using historical system
+telemetry and chronological holdout evaluation.
+
+### Battery Health
+
+![Battery Health](screenshots/battery.png)
+
+Battery capacity, estimated health, degradation
+and charge cycle analysis.
+
+### Storage Analyzer
+
+![Storage Analysis](screenshots/storage.png)
+
+Storage utilization and read-only analysis of file
+categories and personal folders.
+
+### AI Assistant
+
+![AI Assistant](screenshots/assistant.png)
+
+System-aware troubleshooting assistant with direct
+system readings and local LLM integration.
 ## Features
 
 | Module | Function |
