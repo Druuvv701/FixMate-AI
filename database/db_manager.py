@@ -1,3 +1,4 @@
+import os
 
 import sqlite3
 from pathlib import Path
@@ -8,7 +9,7 @@ class DatabaseManager:
 
     def __init__(self):
 
-        project_root = Path(__file__).resolve().parents[1]
+        project_root = Path(os.environ.get("FIXMATE_DATA_ROOT", str(Path(__file__).resolve().parents[1])))
 
         self.data_dir = project_root / "data"
         self.data_dir.mkdir(exist_ok=True)

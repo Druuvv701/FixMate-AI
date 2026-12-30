@@ -1,3 +1,4 @@
+import os
 
 import joblib
 import pandas as pd
@@ -12,7 +13,7 @@ class AnomalyDetector:
 
     def __init__(self):
 
-        project_root = Path(__file__).resolve().parents[1]
+        project_root = Path(os.environ.get("FIXMATE_DATA_ROOT", str(Path(__file__).resolve().parents[1])))
 
         self.model_path = (
             project_root

@@ -50,7 +50,7 @@ export default function EventLogs() {
       try {
 
         const response = await fetch(
-          'http://127.0.0.1:8000/api/event-logs',
+          '/api/event-logs',
           { signal: controller.signal }
         )
 

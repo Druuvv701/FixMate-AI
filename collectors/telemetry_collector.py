@@ -1,3 +1,4 @@
+import os
 from database.db_manager import DatabaseManager
 import csv
 import time
@@ -14,7 +15,7 @@ class TelemetryCollector:
         self.db = DatabaseManager()
         self.interval = interval
 
-        project_root = Path(__file__).resolve().parents[1]
+        project_root = Path(os.environ.get("FIXMATE_DATA_ROOT", str(Path(__file__).resolve().parents[1])))
 
         self.data_dir = project_root / "data"
         self.data_dir.mkdir(exist_ok=True)

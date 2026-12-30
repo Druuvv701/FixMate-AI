@@ -1,3 +1,4 @@
+import os
 
 import json
 import joblib
@@ -72,7 +73,7 @@ def train_model():
         n_estimators=200,
         contamination=0.05,
         random_state=42,
-        n_jobs=-1
+        n_jobs=1
     )
 
     print("\nTraining Isolation Forest...")
@@ -126,7 +127,7 @@ def train_model():
         "evaluation_type": "Unlabeled chronological holdout"
     }
 
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(os.environ.get("FIXMATE_DATA_ROOT", str(Path(__file__).resolve().parents[1])))
 
     model_dir = project_root / "models"
 

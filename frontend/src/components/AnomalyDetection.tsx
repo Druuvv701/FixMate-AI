@@ -92,7 +92,7 @@ export default function AnomalyDetection() {
       try {
 
         const response = await fetch(
-          'http://127.0.0.1:8000/api/anomaly',
+          '/api/anomaly',
           {
             signal: controller.signal
           }

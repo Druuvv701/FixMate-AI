@@ -118,7 +118,7 @@ function Workspace() {
       try {
 
         const response = await fetch(
-          'http://127.0.0.1:8000/api/dashboard',
+          '/api/dashboard',
           {
             signal: controller.signal
           }
@@ -153,7 +153,7 @@ function Workspace() {
         if (active) {
 
           setError(
-            'Cannot connect to FixMate backend. Check that FastAPI is running on port 8000.'
+            'Cannot connect to FixMate backend. Make sure FixMate AI is running.'
           )
 
         }
@@ -591,7 +591,7 @@ function Workspace() {
         </Suspense>
 
         <footer className="main-footer">
-          <span>FixMate AI · Local development</span>
+          <span>FixMate AI · Local diagnostics</span>
           <div className="footer-links">
             <NavLink to="/privacy">Privacy policy</NavLink>
             <NavLink to="/terms">Terms and conditions</NavLink>

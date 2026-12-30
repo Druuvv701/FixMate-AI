@@ -291,3 +291,8 @@ The privacy policy and terms pages in the frontend are local-development drafts,
 ## Project status
 
 This is a locally running portfolio prototype. Public deployment, a custom domain, finalized legal pages and deployment validation remain future work.
+
+
+## Windows beta distribution
+
+See [Windows release instructions](WINDOWS-RELEASE.md) for the launcher, installer build and GitHub Pages landing site. This beta requires Windows testing before distribution.

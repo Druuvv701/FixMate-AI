@@ -1,3 +1,4 @@
+import os
 
 import csv
 from pathlib import Path
@@ -9,7 +10,7 @@ def import_telemetry():
 
     db = DatabaseManager()
 
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(os.environ.get("FIXMATE_DATA_ROOT", str(Path(__file__).resolve().parents[1])))
 
     csv_path = project_root / "data" / "system_telemetry.csv"
 

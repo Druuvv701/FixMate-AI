@@ -68,7 +68,7 @@ function BatteryHealth() {
       try {
 
         const response = await fetch(
-          'http://127.0.0.1:8000/api/battery-health',
+          '/api/battery-health',
           {
             signal: controller.signal
           }

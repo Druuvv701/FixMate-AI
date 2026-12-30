@@ -65,3 +65,5 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+# Windows packaging
+FixMateAI.spec
